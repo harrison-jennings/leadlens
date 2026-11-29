@@ -15,6 +15,7 @@ Each build's exact changes, including Emailens engine updates, are listed in its
 - Suppression comments, and the quick fix that writes them, now work for rule codes that contain a space, such as `<img src>` and `@media hover`.
 - More accurate previews from the Emailens engine. Outlook (New) loads no web fonts and keeps its desktop layout at every viewport, as the real app does. Outlook Classic no longer fills gradients or background images from `<style>` blocks, and keeps negative side margins on `<div>`s. Gmail applies an email's styles by CSS specificity and gives links without a colour its own blue. Yahoo Mail keeps `background-size` and `opacity`, and ignores `visibility` and `text-shadow`.
 - `unbreakable-string` is now an information note instead of a warning, and `image-container-overflow` no longer reports hidden containers.
+- Apple Mail and Apple Mail iOS dark previews now darken an email that declares no colour scheme, as the real apps do: white backgrounds turn dark grey and black text turns white. Add `<meta name="color-scheme" content="light dark">` with a `prefers-color-scheme: dark` block to choose your own dark colours. Gmail Android keeps fixed image widths.
 
 ## 1.0 — October 2026
 
