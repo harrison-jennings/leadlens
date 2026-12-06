@@ -345,9 +345,10 @@
     "typescript": "^5.9.3"
   },
   "overrides": {
+    "cross-spawn": "^7.1.2",
     "diff": "^8.0.3",
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10",
     "serialize-javascript": "^7.0.5"
   },
   "icon": "docs/icon.png",
