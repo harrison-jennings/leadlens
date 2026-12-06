@@ -36,12 +36,8 @@ jobs:
           bun install --frozen-lockfile
           bun audit
 
-      # GHSA-rj75-hqrm-r3gf: postcss-selector-parser 6 arrives through Starlight's
-      # code highlighter (expressive-code > postcss-nested), which doesn't support
-      # the fixed major version yet. It only parses the site's own CSS at build
-      # time, never visitors' input. Remove the exception once the chain updates.
       - name: Website
         working-directory: site
         run: |
           bun install --frozen-lockfile
-          bun audit --ignore=GHSA-rj75-hqrm-r3gf
+          bun audit
