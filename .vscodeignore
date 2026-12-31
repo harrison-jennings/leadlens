@@ -15,6 +15,7 @@ src/**
 out/**/*.map
 out-test/**
 node_modules/**
+patches/**
 build.mjs
 clean-integration-output.mjs
 tsconfig.json

@@ -348,13 +348,18 @@
     "cross-spawn": "^7.1.2",
     "css-what": "^8.1.0",
     "diff": "^8.0.3",
-    "glob": "^14.0.7",
-    "minimatch": "^11.0.10",
+    "domutils": "4.1.2",
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.25",
+    "parse5": "^8.1.1",
     "serialize-javascript": "^7.0.5"
   },
   "icon": "docs/icon.png",
   "galleryBanner": {
     "color": "#121A2B",
     "theme": "dark"
+  },
+  "patchedDependencies": {
+    "domutils@4.1.2": "patches/domutils@4.1.2.patch"
   }
 }
