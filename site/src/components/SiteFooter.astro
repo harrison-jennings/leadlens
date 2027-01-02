@@ -37,8 +37,14 @@ const year = new Date().getFullYear();
       </div>
     </div>
     <div class="footer-legal">
-      <p>Built on the open-source Emailens engine. © {year} Harrison Jennings.</p>
+      <p>Built on the open-source Emailens engine. © <span data-year>{year}</span> Harrison Jennings.</p>
       <p>{TRADEMARK_NOTICE}</p>
     </div>
   </div>
 </footer>
+
+<script>
+  // The page is static, so the year it was built with goes out of date at New Year.
+  const year = document.querySelector("[data-year]");
+  if (year) year.textContent = String(new Date().getFullYear());
+</script>
